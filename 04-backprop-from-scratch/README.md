@@ -12,3 +12,6 @@ A neural network with one hidden layer (8 neurons), written in NumPy only, with 
 - Checking the shape of every array catches most bugs
 - A bug I hit: the training steps sat outside the loop, so the loss never changed. Printing the loss showed it.
 - The learning rate controls the step size: too high overshoots, too low is slow
+
+## Result:
+![Decision boundary](decision_boundary.png)
